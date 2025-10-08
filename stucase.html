@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Page</title>
+    <style> fieldset { margin-bottom:18px; padding:16px; border-radius:6px; border:1px solid #cf1111; }
+            legend { font-weight:700; padding:0 8px; }</style>
+</head>
+
+<body>
+    <header>
+        <nav>
+           <center>
+               <a href="#home">HOME</a>|
+                <a href="#portfolio">PORTFOLIO</a>|
+              <a href="#books">BOOKS</a>|
+              <a href="#gallery">GALLERY</a>|
+                <a href="#about">ABOUT ME</a>|
+                <a href="#contact">CONTACT</a>
+            </center>
+        </nav>
+    </header>
+    <center>
+    <img src="img/logo1.jpg" alt="this is a Logo" class="logo">
+    </center>
+    <main>
+        <center>
+        <section class="gallery">
+            <img src="img/img1.jpg" alt="this is a image in image gallery" height="200px" width="300px">
+            <img src="img/img2.jpg" alt="this is a image in image gallery" height="200px" width="300px">
+            <img src="img/img3.jpg" alt="this is a image in image gallery" height="200px" width="300px">
+        </section>
+        </center>
+        <section class="blog-posts" id="portfolio">
+            <article class="first-article">
+                <center>
+                <h2>Runaway: Beautiful World</h2>
+                <p>APRIL 13, 2015 . 7 COMMENTS . 3 MIN READ . <strong>TRAVEL</strong></p>
+                <img src="img/pic2.jpg" alt="this is a image" class="blog-image" height="500px" width="700px">
+         <p><b>
+        Image-making seems to have been common to virtually all human cultures since at least the Paleolithic era. 
+    Prehistoric examples of rock art—including cave paintings, petroglyphs, rock reliefs,
+and geoglyphs—have been found on every inhabited continent. Many of these images seem to have served various purposes: 
+as a form of record-keeping; as an element of spiritual, religious, or magical practice; or even as a form of communication. Early writing systems, including hieroglyphics, ideographic writing,
+    and even the Roman alphabet, owe their origins in some respects to pictorial representations.
+            </b>  </p>
+                    </center>
+                <p>Continue... </p>
+            </article>
+            <article>
+                <center>
+                <h2>Nature</h2>
+                <p>JUNE 07, 2014 . 21 COMMENTS . 3 MIN READ . <strong>ADMIRING</strong></p>
+                <video src=" img/video.mp4" class="blog-video" controls height="300px" width="500px"></video>
+               <p><b>Nature is a common notion, which everyone is familiar with as long as we 
+                are not asked to define it. This is normal: there is no consensus definition of it, 
+                and the term is rejected by most academic disciplines in both the sciences and the 
+                humanities. Yet it stays, and even better: it is eminently political – and even more so 
+                at a time when the idea of “protecting nature” is pressing. In this article,
+                 we attempt to unravel its mysteries, tracing its origin, its evolution and 
+                 the succession of issues in which it has found itself in a central position. </b></p>
+                 </center>
+                <p>Continue Reading ... </p>
+            </article>
+            <article>
+                <center>
+                <h2>Art Of Sounds </h2>
+                <p>MAY 15, 2014 . 15 COMMENTS . 3 MIN READ . <strong>SOUNDS</strong></p>
+                <audio src="img/sample-3s.mp3" class="blog-audio" controls></audio>
+              <p><b>Sounds of nature include natural, non-biological sounds like water (rivers, waves, rain), 
+                wind, and thunder, as well as sounds produced by non-human organisms like birdsong and insect chirps.
+                 These sounds have been shown to have a positive impact on human health,
+                 decreasing stress and promoting relaxation and focus</b></p>
+                 </center>
+                <p>Continue Reading ... </p>
+            </article>
+        </section>
+        <center>
+        <section id="books" class="books-section">
+            <h2>Books</h2>
+            <div class="books-container">
+                <article class="book">
+                    <img src="img/book1.jpg"   width="200" height="300"  alt="Book">
+                    <div class="book-info">
+                        <h3> BOOKNAME:Fire, Bed, and Bone</h3>
+                        <p><strong>Author:</strong> Henrietta Branford</p>
+                        <p class="description"><b>The narrator of this tale is a hunting dog, living in a peasant household in 1381. Unrest is spreading among the peasants of Southern England, who are tired of the injustice they suffer at the hands of landlords. Rebellion is in the air, and life is about to change for man and dog.
+                        </b> </p>
+                    </div>
+                </article>
+                <article class="book">
+                    <img src="img/book2.jpg"    width="200" height="300" alt="Book">
+                    <div class="book-info">
+                        <h3>BOOKNAME:The Final Year</h3>
+                        <p><strong>Author:</strong>Matt Goodfellow, Joe Todd-Stanton(Illustrator)</p>
+                        <p class="description"><b>Life can be tough in your last year of primary school. Tests to take, preparing for the change to high school. Nate is ready for it all, knowing his best friend PS at his side - they’ ve been inseparable since Nursery. But when they are put in two different classes and PS finds a new friend in Turner, the school bully, his world turns upside-down. As he struggles to make sense of this and forge new friendships, he’ s dealt another blow when his youngest brother, Dylan is rushed into hospital.</b></p>
+                    </div>
+                </article>
+                <article class="book">
+                    <img src="img/book3.jpg"   width="200" height="300" alt="Book">
+                    <div class="book-info">
+                        <h3>BOOKNAME:Once</h3>
+                        <p><strong>Author:</strong>Morris Gleitzman</p>
+                        <p class="description"><b>Once by Morris Gleitzman is the story of a young Jewish boy who is determined to escape the orphanage he lives in to save his Jewish parents from the Nazis in the occupied Poland of the Second World War.</b>
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="contact-form" id="contact">
+            <h2>Contact Me</h2>
+            <form action="" method="post" enctype="application/x-www-form-urlencoded">
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+        <section class="image-gallery-post" id="gallery">
+            <h2>Finding Peacefull Life</h2>
+            <p>JUNE 07, 2015 . 83 COMMENTS . 3 MIN READ . <strong>LIFE</strong></p>
+            <section class="gallery">
+                <img src="img/dow1.jpg" alt="this is a image" height="200px" width="300px">
+                <img src="img/dow2.jpg" alt="this is a image" height="200px" width="300px">
+                <img src="img/dow3.jpg" alt="this is a image" height="200px" width="300px">
+            </section><br>
+            <section class="gallery">
+                <img src="img/dow4.jpg" alt="this is a image" height="200px" width="300px">
+                <img src="img/dow5.jpg" alt="this is a image" height="200px" width="300px">
+                <img src="img/dow6.jpg" alt="this is a image" height="200px" width="300px">
+            </section>
+           <p></p>
+        </section>
+        <section class="quote-post">
+            <h2>Doct Format Quote</h2>
+            <blockquote>
+                <p>"The writer should have a comprehensive outlook. 
+                    He should aim at a holistic understanding of the prevailing social,
+                     political and economic conditions."</p>
+                <footer>Famous Author - <cite>JAYAKANTHAN JK</cite></footer><br>
+                <button>-- OLDER POSTS</button>
+        </section>
+    </main>
+<center>
+    <footer class="footer" id="about" style="background-color:lightgray;">
+        <section class="footer-section">
+            <article>
+                <h5 >ABOUT ME</h5>
+                <img src="img/images.jpg" alt="this is a sample avatar image" height="200px" width="200px"><br>
+                 <img src="img/telegram.png"  width="24px"  alt="whatapp">
+                  <img src="img/insta.jpg"  width="24px"  alt="whatapp">
+                   <img src="img/tweee.jpg"  width="24px"  alt="whatapp">
+                    <img src="img/what.png"  width="24px"  alt="whatapp">
+                    
+                <p>Hello, I am A Tamil Writer. I Live in a Small Town Somewhere in the World</p>
+            </article>
+        
+            <article>
+                <h5>TAGS</h5>
+                <div class="tags">
+                    <button>adaptive</button>
+                    <button>design</button>
+                    <button>html</button><br>
+                    <button>responsive</button>
+                    <button>think</button><br>
+                    <button>web design</button>
+                    <button>css</button><br>
+                    <button>animation</button>
+                    <button>layout</button><br>
+                    <button>mobile</button>
+                    <button>think</button><br>
+                    <button>typography</button>
+                </div>
+            </article>
+            </center>
+            <center>
+            <div>
+            
+            <fieldset style="background-color: bisque;">
+                <legend style="text-align: center;"><h2 >CATEGORY</h2></legend>
+                <h4>NATURE</h4>
+                <h4>LIFE</h4>
+                <h4>TRAVEL</h4>
+            </fieldset>
+                </div>
+                <fieldset style="background-color: beige;">
+                <legend style="text-align: center;"><h3>RECENT POSTS</h3></legend>
+                <p>Runaway: Beautiful Life</p>
+                <p>Nature</p>
+                <p>Sounds Of Art</p>
+                <p>Books</p>
+                <p>Find Peacefull Life</p>
+                </fieldset>
+           </center>
+        </section>
+        <p style=" background-color: black; color: aliceblue; height: 90px; text-align: center; border-top: 50px;">Crafted with &hearts; by Pixelswars</p>
+    </footer>
+</body>
+
+</html>
